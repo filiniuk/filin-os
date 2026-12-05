@@ -1,0 +1,1 @@
+qemu-system-i386 -drive file=./build/filinos.iso,format=raw,if=ide -snapshot -boot c
